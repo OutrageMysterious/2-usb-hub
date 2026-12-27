@@ -1,0 +1,7 @@
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+USB-Hub PCB,PCB,1,18.57,18.57,https://cart.jlcpcb.com/smt-order/?pcbFileNo=1c88cd7f72b14e119a48d3c5b32f111c,JLCPCB,Grant,The actual PCB
+PCB Assembly,PCB,1,25.43,25.43,https://cart.jlcpcb.com/smt-order/?pcbFileNo=1c88cd7f72b14e119a48d3c5b32f111c,JLCPCB,Grant,
+Shipping,Shipping,1,34.90,34.90,,JLCPCB,Grant,
+Duty/Tax,Tax or fee,1,15.41,15.41,,JLCPCB,Grant,
+Duty/Tax,Tax or fee,1,4.44,4.44,,JLCPCB,Grant,
+Total,,,,98.75,,,,
